@@ -38,8 +38,8 @@ Open `index.html` in a browser. No build tools or package installation are requi
 
 ## Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: (https://github.com/hossamelgendy101/Article-Preview-Component)
+- Live Site URL: (https://article-preview-component-fawn-kappa.vercel.app/)
 
 ## Challenge
 
